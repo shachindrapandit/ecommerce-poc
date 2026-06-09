@@ -1,0 +1,61 @@
+# ======================
+# Java / Maven
+# ======================
+target/
+build/
+out/
+
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven Wrapper (keep scripts, ignore downloaded jar)
+.mvn/wrapper/maven-wrapper.jar
+
+# ======================
+# IntelliJ IDEA
+# ======================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# Environment / Secrets
+# ======================
+.env
+.env.*
+!.env.example
+
+# Keys / Certificates
+*.pem
+*.key
+*.jks
+*.p12
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ======================
+# Temporary Files
+# ======================
+*.swp
+*.swo
+*~
+
+# ======================
+# Coverage
+# ======================
+jacoco.exec
+coverage/
