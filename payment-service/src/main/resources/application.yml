@@ -9,6 +9,9 @@ spring:
       key-serializer: org.apache.kafka.common.serialization.StringSerializer
       value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
 
+      properties:
+        interceptor.classes: com.ecommerce.kafka.KafkaProducerInterceptor
+
     consumer:
       group-id: payment-group
       auto-offset-reset: earliest

@@ -3,12 +3,14 @@ package com.ecommerce.payment_service.consumer;
 import com.ecommerce.events.OrderCreatedEvent;
 import com.ecommerce.events.PaymentFailedEvent;
 import com.ecommerce.payment_service.metrics.PaymentMetrics;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Component;
 import com.ecommerce.payment_service.external.ExternalPaymentGateway;
 
+@Slf4j
 @Component
 public class PaymentConsumer {
 
